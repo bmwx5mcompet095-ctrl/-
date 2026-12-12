@@ -1,0 +1,6 @@
+{
+  "name": "ТОЧКА Автосервис",
+  "description": "Автосервис в Уфе. Диагностика за 30 минут, точная цена до начала ремонта, письменная гарантия 12 месяцев.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
