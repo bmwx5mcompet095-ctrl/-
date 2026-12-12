@@ -450,6 +450,7 @@ export default function App() {
         body: JSON.stringify({
           name: name.trim(),
           phone: phone.trim(),
+          car: carModel.trim() || selectedBrand || '',
           carModel: carModel.trim(),
           comment: comment.trim(),
           brand: selectedBrand ?? '',
