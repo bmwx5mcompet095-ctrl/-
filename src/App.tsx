@@ -4,6 +4,7 @@
  */
 
 import { useEffect, useRef, useState, type ReactNode } from 'react';
+import { Analytics } from '@vercel/analytics/react';
 
 const TELEGRAM_URL = 'https://t.me/username';
 const WHATSAPP_URL = 'https://wa.me/79922223939';
@@ -830,6 +831,7 @@ export default function App() {
           </div>
         </div>
       )}
+      <Analytics />
     </div>
   );
 }
