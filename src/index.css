@@ -7,11 +7,41 @@
 @layer base {
   html,
   body {
-    background-color: #111214;
-    color: #f2f2f0;
+    background-color: #ecedee;
+    color: #111214;
     font-family: "Golos Text", sans-serif;
+    font-size: 16px;
     scroll-behavior: smooth;
     overflow-x: hidden;
+  }
+
+  h1,
+  h2,
+  h3 {
+    text-wrap: balance;
+  }
+
+  section[id] {
+    scroll-margin-top: 24px;
+  }
+
+  a,
+  button,
+  input,
+  textarea {
+    transition-property: opacity, color, background-color, border-color;
+    transition-duration: 150ms;
+  }
+
+  a:focus-visible,
+  button:focus-visible {
+    outline: 2px solid #c8421e;
+    outline-offset: 3px;
+  }
+
+  a:active,
+  button:active {
+    opacity: 0.7;
   }
 
   @media (prefers-reduced-motion: reduce) {
